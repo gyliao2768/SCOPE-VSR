@@ -2,3 +2,5 @@ DOVE-README.md
 Grounding-IQA-README.md
 Grounding-IQA.html
 **/Grounding-IQA_files
+*.tmp
+/project_page/videos/
